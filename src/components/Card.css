@@ -1,0 +1,93 @@
+.card-container {
+  display: flex;
+  gap: 30px;          
+  flex-wrap: wrap;    
+  justify-content: center;
+  margin-top: 30px;
+  padding-bottom: 30px; 
+}
+
+.card {
+  background-color: white;
+  padding: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+  margin: 0 14px;
+  width: 300px;
+  border-radius: 14px;
+  transition: transform 0.3s ease;
+  min-height: 350px;
+  justify-content: space-between; 
+}
+
+
+.icon-center img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;  
+}
+
+.card-content h1 {
+  font-size: 1.4rem;
+  margin-bottom: 10px;
+  text-align: center;
+}
+
+.card-content p {
+  font-family: Georgia, "Times New Roman", Times, serif;
+  text-align: center;
+  color: #444;
+  font-size: 14px;
+}
+
+.button {
+  display: flex;
+  justify-content: center; 
+  gap: 10px;              
+  margin-top: auto;         
+}
+
+
+.btn-edit {
+  background-color:rgb(10, 138, 6);
+  border-radius: 5px;
+  padding: 4px 8px;
+  border: 1px solid rgb(10, 138, 6);
+  color: white;
+  display: flex;
+  margin-top: 25px;
+  margin-left: 60px;
+  font-weight: bold;
+}
+
+.btn-delete{
+  background-color:#ee0b0b;
+    border-radius: 5px;
+    padding: 4px 8px;
+    border: 1px solid #ee0b0b;
+    color: white;
+    display: flex;
+    margin-top: 25px;
+}
+
+.btn-edit:hover {
+  background-color: #2c5aa0;
+}
+
+.btn-delete {
+  background-color: #e63946;
+}
+
+.btn-delete:hover {
+  background-color: #b32a36;
+}
+
+.post {
+  font-size: large;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}

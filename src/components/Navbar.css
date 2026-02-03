@@ -1,0 +1,82 @@
+.container {
+  /* background-color: rgb(138, 138, 221); */
+  height: 80px;
+  padding: 0 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.container-dark {
+  background-color:rgb(45, 45, 90);
+}
+
+.container-light {
+  background-color: rgb(138, 138, 221); /* Purple */
+}
+
+  
+  /* LOGO */
+  .logo {
+    margin: 0;
+    font-size: 29px;
+  }
+  
+  /* MENU */
+  .menubar ul {
+    display: flex;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    align-items: center;
+  }
+  
+  .menubar li {
+    display: flex;
+    align-items: center;
+  }
+  
+  .menu {
+    text-decoration: none;
+    padding: 10px 20px;
+    font-size: 20px;
+    color: rgb(236, 233, 233);
+    cursor: pointer;
+  }
+  
+  .menu:hover {
+    color: rgb(207, 216, 186);
+  }
+  
+  .active-link {
+    border-bottom: 2px solid white;
+  }
+  
+  .right-section {
+    display: flex;
+    align-items: center;  
+    gap: 8px;        
+  }
+  
+  .dark-mode {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    font-size: 17px;
+  }
+  
+  .profile-btn {
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    background-color: #676afa;
+    color: white;
+    border: none;  
+    display: flex;              
+    align-items: center;       
+    justify-content: center;  
+    font-weight: bold;
+    font-size: 16px;
+    cursor: pointer;
+  }
+  

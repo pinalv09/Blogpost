@@ -1,0 +1,60 @@
+.home-title{
+    color: rgb(132, 132, 252);
+    font-size: 30px;
+    margin: 20px;
+   text-align: center;
+    
+}
+.icon{
+    height: 180px;
+    width: 180px;
+}
+.card-container.dark {
+    background-color: transparent;
+  }
+  
+  .card-container.light {
+    background-color: transparent;
+    
+  }  
+  .posts-section.dark {
+    background-color:rgb(45, 45, 90);
+    min-height: 100vh;
+  }
+  
+  .posts-section.light {
+    background-color: #f5f5f5;
+    min-height: 100vh;
+  }
+ 
+  
+.scroll-top-btn {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    width: 55px;
+    height: 55px;
+    background-color: #7474dd;
+    border: none;
+    border-radius: 50%;
+    cursor: pointer;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.3s ease;
+}
+  
+.scroll-top-btn:hover {
+    transform: translateY(-4px);
+}
+  
+.scroll-top-img {
+    font-size: 26px;
+    color: #ffffff;
+    transition: transform 0.3s ease;
+}
+  
+.scroll-top-btn:hover .scroll-top-img {
+    transform: translateY(-2px);
+}

@@ -1,0 +1,16 @@
+.footer {
+  margin-top: 40px;
+  padding: 15px 0;
+  text-align: center;
+  font-size: 25px;
+  color: white;
+}
+
+
+.footer.dark {
+  background-color: rgb(45, 45, 90); 
+}
+
+.footer.light {
+  background-color: rgb(138, 138, 221); 
+}
